@@ -1,5 +1,3 @@
-##How to use it
-
 First load the fretboard.js file into a script tag in your HTML document. Also load the styles.css file. 
 
 Then initialize on your element:
