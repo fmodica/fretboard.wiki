@@ -66,5 +66,3 @@ $(".my-fretboard-js").fretboard({
     // Configuration properties
 });
 ```
-
-See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme.
