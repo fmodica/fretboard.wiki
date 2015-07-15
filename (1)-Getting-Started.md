@@ -22,4 +22,4 @@ The fretboard itself has a CSS class of "fretboard-body" and you can set things 
 
 You can also change how most of the other fretboard elements look directly with CSS.
 
-See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme. (Why would I do an astronomy theme? I don't know. I majored in astronomy. Whatever.)
+See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme (why would I do this? I don't know. I majored in astronomy. Whatever...)
