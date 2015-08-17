@@ -7,3 +7,7 @@ $(".my-fretboard-js").fretboard();
 ```
 
 This is enough to create the default fretboard. 
+
+Learn about configuration:
+
+https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration
