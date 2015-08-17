@@ -7,6 +7,8 @@ $(".my-fretboard-js").fretboard({
     // Configuration properties
 });
 
+Here are the properties you can add to your configuration object:
+
 ```
 allNoteLetters: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
