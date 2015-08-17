@@ -2,10 +2,12 @@ The majority of the fretboard's HTML elements (which represent strings, frets, n
 
 The fretboard itself has a CSS class of "fretboard-body" and you can set things like its background (maybe use a cool image!), border, box-shadow etc.
 
+```
 .fretboard-container .fretboard-body {
     background: wheat;
     border: 1px solid gray;
 }
+```
 
 You can also change how most of the other fretboard elements look directly with CSS.
 
