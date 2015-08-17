@@ -1,5 +1,13 @@
 ## Configuration Object
 
+You can pass a configuration object in when initializing the fretboard:
+
+```
+$(".my-fretboard-js").fretboard({
+    // Configuration properties
+});
+
+```
 allNoteLetters: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
 ```
@@ -58,11 +66,3 @@ animationSpeed: This determines how fast the fretboard body and all inner elemen
 noteCircleList: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
-
-Pass your configuration object in when initializing the fretboard:
-
-```
-$(".my-fretboard-js").fretboard({
-    // Configuration properties
-});
-```
