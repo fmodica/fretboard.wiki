@@ -122,3 +122,7 @@ Unclick all of the clicked notes:
 ``` 
 fretboardInstance.clearClickedNotes();
 ```
+
+Check out how to style the fretboard:
+
+https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
