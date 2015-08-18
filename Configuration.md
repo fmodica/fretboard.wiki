@@ -68,6 +68,6 @@ function($fretboardContainer, $fretboardBody) {
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
-Check out the API:
+Learn about the API:
 
 https://github.com/fmodica/responsive-fretboard.js/wiki/API
