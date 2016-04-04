@@ -45,9 +45,9 @@ $(".my-fretboard-js").fretboard({
 
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's inputs while the form is being submitted).
 
-**noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In 'interval' mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
+**noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
-**intervalSettings**: When **noteMode** (above) is 'interval', this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
+**intervalSettings**: When **noteMode** (above) is "interval", this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
 
 ```
 {
