@@ -47,13 +47,24 @@ $(".my-fretboard-js").fretboard({
 
 **noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In 'interval' mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
-**intervalSettings**: When **noteMode** (above) is 'interval', this setting determines how the intervals are displayed, and the root to which they are related. The default is:
+**intervalSettings**: When **noteMode** (above) is 'interval', this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default:
 
 ```
 {
     intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
     root: "C"
-},
+}
+
+```
+Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G onto the fretboard, they would show as "1, b3, 5". If you changed the **intervalSettings** object to:
+
+```
+{
+    intervals: ['R', 'b2/b9', '9', 'b3/#9', '3', '4/11', 'b5/#11', '5', 'b6/#5', '6/13/bb7', 'b7', '7'],
+    root: "G"
+}
+```
+"root" property to "G" you would instead see "4, b6, 1", since the intervals will display according to the "intervals" array and are not relative to the root "G".
 ```
 
 **dimensionsFunc**: The default function will make the ".fretboard-body" element grow via animation to meet the width and height of its container, which is the ".fretboard-container" element. Technically, this means you can simply set the ".fretboard-container" height/width in CSS, and that will often be sufficient for responsive behavior. But you can supply your own dimensionsFunc function if you want the height/width of the fretboard body to be a complex function of perhaps the number of strings, frets, etc.
