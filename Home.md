@@ -9,12 +9,6 @@ $(".my-fretboard-js").fretboard({
 
 ```
 
-**allNoteLetters**: An array of strings which represent how the note letters are displayed when the **noteMode** property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
-
-```
-["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
-```
-
 **tuning**: An array of note objects that represents the tuning, from high to low. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
 
 ```
@@ -44,6 +38,12 @@ $(".my-fretboard-js").fretboard({
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
 
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's inputs while the form is being submitted).
+
+**allNoteLetters**: An array of strings which represent how the note letters are displayed when the **noteMode** property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
+
+```
+["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
+```
 
 **noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
