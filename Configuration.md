@@ -39,7 +39,7 @@ $(".my-fretboard-js").fretboard({
 }]
 ```
 
-**numFrets**: 15 by default
+**numFrets**: 16 by default
 
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
 
