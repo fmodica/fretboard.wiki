@@ -56,7 +56,7 @@ $(".my-fretboard-js").fretboard({
 }
 
 ```
-Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you changed the **intervalSettings** object below:
+Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you changed the **intervalSettings** object to:
 
 ```
 {
