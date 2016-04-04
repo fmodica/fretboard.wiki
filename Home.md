@@ -67,6 +67,13 @@ Thus given the above object, if your **noteMode** was "interval" and you had cli
 ```
 you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will display according to this "intervals" array and are now relative to the root "G".
 
+**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms).
+
+**noteCircleList**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
+
+```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
+
+
 **dimensionsFunc**: The default function will make the ".fretboard-body" element grow via animation to meet the width and height of its container, which is the ".fretboard-container" element. Technically, this means you can simply set the ".fretboard-container" height/width in CSS, and that will often be sufficient for responsive behavior. But you can supply your own dimensionsFunc function if you want the height/width of the fretboard body to be a complex function of perhaps the number of strings, frets, etc.
 
 Here is an example dimensionsFunc override. You are passed the ".fretboard-container" and ".fretboard-body" as jQuery objects. You then return an object with height and/or width properties:
@@ -80,13 +87,6 @@ Here is an example dimensionsFunc override. You are passed the ".fretboard-conta
         };
     }
 ```
-
-**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms).
-
-**noteCircleList**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
-
-```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
-
 Learn about the API:
 
 https://github.com/fmodica/responsive-fretboard.js/wiki/API
