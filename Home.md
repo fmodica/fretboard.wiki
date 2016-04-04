@@ -47,7 +47,7 @@ $(".my-fretboard-js").fretboard({
 
 **noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In 'interval' mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
-**intervalSettings**: When **noteMode** (above) is 'interval', this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default:
+**intervalSettings**: When **noteMode** (above) is 'interval', this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
 
 ```
 {
