@@ -13,9 +13,7 @@ var fretboardInstance = $(".my-fretboard-js").data('fretboard');
 Set chord mode (true to allow clicking of chords, false for scales)
 
 ```
-var isChordMode = false;
-
-fretboardInstance.setChordMode(isChordMode);
+fretboardInstance.setChordMode(false);
 ```
         
 Trigger note clicks. Here is an example of programatically clicking a Cmaj7 chord onto the fretboard with an optional CSS class if you want to control styling of different notes:
@@ -78,9 +76,7 @@ $(".my-fretboard-js").on("notesClicked", function() {
 Disable/enable note clicking:
 
 ```
-var isDisabled = true;
-
-fretboardInstance.setNoteClickingDisabled(isDisabled);
+fretboardInstance.setNoteClickingDisabled(true);
 ```
 
 Change the tuning by passing in a new tuning array. For example, to change to Drop D:
@@ -112,9 +108,7 @@ fretboardInstance.setTuning(tuning);
 Change the number of frets: 
 
 ``` 
-var numFrets = 15;
-
-fretboardInstance.setNumFrets(numFrets);
+fretboardInstance.setNumFrets(24);
 ``` 
 
 Unclick all of the clicked notes:
