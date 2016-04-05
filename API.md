@@ -65,14 +65,6 @@ Get all notes that were clicked by the user or set programatically:
 var clickedNotes = fretboardInstance.getClickedNotes();
 ```
 
-You may want to call this whenever a "notesClicked" event is triggered, to stay updated with what the user is doing.
-
-```
-$(".my-fretboard-js").on("notesClicked", function() {
-    var clickedNotes = fretboardInstance.getClickedNotes();
-});
-```
-
 Disable/enable note clicking:
 
 ```
@@ -117,6 +109,11 @@ Unclick all of the clicked notes:
 fretboardInstance.clearClickedNotes();
 ```
 
+Change the note mode to "letter" to show note letters or "interval" to show intervals:
+
+```
+    fretboardInstance.setNoteMode('interval'); // or "letter"      
+```
 Learn about styling the fretboard:
 
 https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
