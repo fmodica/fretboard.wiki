@@ -94,7 +94,7 @@ function ($fretboardContainer, $fretboardBody, settings) {
 [function() {
     var notes = fretboardInstance.getClickedNotes();
 }, function() {
-    console.log("On clicked notes change 2");
+    console.log("Do something else");
 }]
 ```
 Learn about the API:
