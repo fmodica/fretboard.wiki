@@ -6,7 +6,6 @@ You can pass a configuration object in when initializing the fretboard:
 $(".my-fretboard-js").fretboard({
     // Configuration properties
 });
-
 ```
 
 **tuning**: An array of note objects that represents the tuning, from high to low. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
@@ -54,7 +53,6 @@ $(".my-fretboard-js").fretboard({
     intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
     root: "C"
 }
-
 ```
 Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the **intervalSettings** object to:
 
@@ -63,7 +61,6 @@ Thus given the above object, if your **noteMode** was "interval" and you had cli
     intervals: ['R', 'b2/b9', '9', 'b3/#9', '3', '4/11', 'b5/#11', '5', 'b6/#5', '6/13/bb7', 'b7', '7'],
     root: "G"
 }
-
 ```
 you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will display according to this "intervals" array and are now relative to the root "G".
 
