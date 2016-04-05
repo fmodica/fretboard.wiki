@@ -2,11 +2,14 @@
 
 You can pass a configuration object in when initializing the fretboard:
 
+
 ```
 $(".my-fretboard-js").fretboard({
     // Configuration properties
 });
 ```
+
+### Properties
 
 **tuning**: An array of note objects that represents the tuning, from high to low. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
 
