@@ -79,13 +79,13 @@ you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will displa
 Here is an example dimensionsFunc override. You are passed the ".fretboard-container" and ".fretboard-body" as jQuery objects. You then return an object with height and/or width properties:
 
 ```
-    dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
-        var numStrings = settings.tuning.length;
+dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
+    var numStrings = settings.tuning.length;
 
-        return {
-            height: numStrings * 32
-        };
-    }
+    return {
+        height: numStrings * 32
+    };
+}
 ```
 Learn about the API:
 
