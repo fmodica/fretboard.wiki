@@ -112,7 +112,7 @@ fretboardInstance.clearClickedNotes();
 Change the note mode to "letter" to show note letters or "interval" to show intervals:
 
 ```
-    fretboardInstance.setNoteMode('interval'); // or "letter"      
+fretboardInstance.setNoteMode('interval'); // or "letter"      
 ```
 
 Change the interval settings to show intervals differently or relative to a different root (this only applies if noteMode is set to "interval"):
