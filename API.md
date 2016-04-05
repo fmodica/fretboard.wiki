@@ -124,6 +124,13 @@ fretboardInstance.setIntervalSettings({
 });
 ```
 
+Add a callback function to execute when notes are clicked onto (or removed from) the fretboard:
+
+```
+fretboardInstance.addNotesClickedListener(function() {
+    // Do something
+});
+```
  
 Learn about styling the fretboard:
 
