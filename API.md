@@ -114,6 +114,17 @@ Change the note mode to "letter" to show note letters or "interval" to show inte
 ```
     fretboardInstance.setNoteMode('interval'); // or "letter"      
 ```
+
+Change the interval settings to show intervals differently or relative to a different root (this only applies if noteMode is set to "interval"):
+
+```
+fretboardInstance.setIntervalSettings({
+    intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
+    root: "G"
+});
+```
+
+ 
 Learn about styling the fretboard:
 
 https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
