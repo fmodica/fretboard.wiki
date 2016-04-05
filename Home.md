@@ -79,13 +79,23 @@ you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will displa
 Here is an example dimensionsFunc override. You are passed the ".fretboard-container" and ".fretboard-body" as jQuery objects. You then return an object with height and/or width properties:
 
 ```
-dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
+function ($fretboardContainer, $fretboardBody, settings) {
     var numStrings = settings.tuning.length;
 
     return {
         height: numStrings * 32
     };
 }
+```
+
+**onClickedNotesChange**: An array of functions (callbacks) to be executed when clicked notes are changed. This will fire when a user clicks a note in the UI, or when you call **setClickedNotes**, **clearClickedNotes**, or **setTuning**. An example might be an array with one function to capture the clicked notes, and another function to do something else:
+
+```
+[function() {
+    var notes = fretboardInstance.getClickedNotes();
+}, function() {
+    console.log("On clicked notes change 2");
+}]
 ```
 Learn about the API:
 
