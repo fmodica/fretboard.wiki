@@ -12,3 +12,5 @@ The fretboard itself has a CSS class of "fretboard-body" and you can set things 
 You can also change how most of the other fretboard elements look directly with CSS.
 
 See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme (why would I do this? I don't know. I majored in astronomy. Whatever...)
+
+Note that in the future I may provide other fretboard renderers (e.g. an SVG renderer). You can also write one yourself (details to come).
