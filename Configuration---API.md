@@ -160,6 +160,62 @@ fretboardInstance.addNotesClickedListener(function() {
 });
 ```
 
+## Additional API Methods
+
+Programatically click (show) the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes, so you can distinguish between notes programatically set by you, and notes clicked by the user:
+
+```
+var clickedNotes = [{
+        stringItsOn: {
+            letter: "E",
+            octave: 4
+        },
+        fretNumber: 3,
+        cssClass: "css-class-1"
+    },{
+        stringItsOn: {
+            letter: "B",
+            octave: 3
+        },
+        fretNumber: 5,
+        cssClass: "css-class-1"
+    }, {
+        stringItsOn: {
+            letter: "G",
+            octave: 3
+        },
+        fretNumber: 4,
+        cssClass: "css-class-1"
+    }, {
+        stringItsOn: {
+            letter: "D",
+            octave: 3
+        },
+        fretNumber: 5,
+        cssClass: "css-class-1"
+    }, {
+        stringItsOn: {
+            letter: "A",
+            octave: 2
+        },
+        fretNumber: 3,
+        cssClass: "css-class-1"
+    }];
+        
+fretboardInstance.setClickedNotes(clickedNotes);
+```
+
+Get all notes that are currently clicked (shown) on the fretboard:
+
+```
+var clickedNotes = fretboardInstance.getClickedNotes();
+```
+
+Unclick (hide) all of the clicked notes:
+
+``` 
+fretboardInstance.clearClickedNotes();
+```
 Learn about styling the fretboard:
 
 https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
