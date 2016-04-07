@@ -76,17 +76,17 @@ fretboardInstance.setNoteClickingDisabled(true);
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
-This cannot yet be changed via API.
+This cannot yet be changed via the API.
 
 **noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to "letter". The other option is "interval". In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
 Change the note mode via the API:
 
 ```
-fretboardInstance.setNoteMode('interval'); // or "letter"      
+fretboardInstance.setNoteMode("interval");      
 ```
 
-**intervalSettings**: When **noteMode** (above) is "interval", this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
+**intervalSettings**: When "noteMode" (above) is equal to "interval", the "intervalSettings" property applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
 
 ```
 {
@@ -95,7 +95,7 @@ fretboardInstance.setNoteMode('interval'); // or "letter"
 }
 ```
 
-Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the **intervalSettings** object to:
+Thus given the above object, if your "noteMode" property was equal to "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the "intervalSettings" object to:
 
 ```
 {
@@ -111,16 +111,19 @@ Change the interval settings via the API:
 ```
 fretboardInstance.setIntervalSettings({
     intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
-    root: "G"
+    root: "C#/Db"
 });
 ```
 
-**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms).
+**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms). 
+
+This cannot yet be changed via the API.
 
 **noteCircleList**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
+This cannot yet be changed via the API.
 
 **dimensionsFunc**: The default function will make the ".fretboard-body" element grow via animation to meet the width and height of its container, which is the ".fretboard-container" element. Technically, this means you can simply set the ".fretboard-container" height/width in CSS, and that will often be sufficient for responsive behavior. But you can supply your own dimensionsFunc function if you want the height/width of the fretboard body to be a complex function of perhaps the number of strings, frets, etc.
 
@@ -132,9 +135,12 @@ function ($fretboardContainer, $fretboardBody, settings) {
 
     return {
         height: numStrings * 32
+        // width too if you like
     };
 }
 ```
+
+This cannot yet be changed via the API.
 
 **onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard. This will fire when a user clicks a note in the UI, or when you call **setClickedNotes**, **clearClickedNotes**, **setTuning**, or **setNumFrets**. An example array might contain one function to capture the clicked notes, and another function to do something else:
 
@@ -144,6 +150,14 @@ function ($fretboardContainer, $fretboardBody, settings) {
 }, function() {
     console.log("Do something else");
 }]
+```
+
+Add another callback function to execute when notes are clicked on (or removed from) the fretboard via the API:
+
+```
+fretboardInstance.addNotesClickedListener(function() {
+    // Do a third thing
+});
 ```
 
 Learn about the API:
