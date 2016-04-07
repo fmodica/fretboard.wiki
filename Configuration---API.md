@@ -70,7 +70,7 @@ Enable / disable note clicking via the API:
 fretboardInstance.setNoteClickingDisabled(true);
 ```
 
-**allNoteLetters**: An array of strings which represent how the note letters are displayed when the **noteMode** property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
+**allNoteLetters**: An array of strings which represent how the note letters are displayed when the "noteMode" property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
 ```
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
@@ -78,7 +78,7 @@ fretboardInstance.setNoteClickingDisabled(true);
 
 This cannot yet be changed via API.
 
-**noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
+**noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to "letter". The other option is "interval". In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
 
 Change the note mode via the API:
 
