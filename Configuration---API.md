@@ -1,7 +1,6 @@
-## Configuration Object
+## Configuration / API
 
-You can pass a configuration object in when initializing the fretboard:
-
+You can pass a configuration object in when initializing the 
 
 ```
 $(".my-fretboard-js").fretboard({
@@ -9,7 +8,13 @@ $(".my-fretboard-js").fretboard({
 });
 ```
 
-### Properties
+Then you can interact with the fretboard via the API:
+
+```
+var fretboardInstance = $(".my-fretboard-js").data('fretboard');
+```
+
+### Configuration Properties
 
 **tuning**: An array of note objects that represents the tuning, from high to low. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
 
@@ -35,9 +40,27 @@ $(".my-fretboard-js").fretboard({
 }]
 ```
 
+Change the tuning via the API:
+
+``` 
+fretboardInstance.setTuning(tuning);
+```
+
 **numFrets**: 16 by default
 
+Change the number of frets via the API:
+
+``` 
+fretboardInstance.setNumFrets(24);
+``` 
+
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
+
+Change chord mode via the API:
+
+```
+fretboardInstance.setChordMode(false);
+```
 
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's inputs while the form is being submitted).
 
