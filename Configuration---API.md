@@ -160,6 +160,6 @@ fretboardInstance.addNotesClickedListener(function() {
 });
 ```
 
-Learn about the API:
+Learn about styling the fretboard:
 
-https://github.com/fmodica/responsive-fretboard.js/wiki/API
+https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
