@@ -162,7 +162,7 @@ fretboardInstance.addNotesClickedListener(function() {
 
 ## Additional API Methods
 
-Programatically click (show) the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes, so you can distinguish between notes programatically set by you, and notes clicked by the user:
+You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes, so you can distinguish between notes programatically set by you, and notes clicked by the user:
 
 ```
 var clickedNotes = [{
