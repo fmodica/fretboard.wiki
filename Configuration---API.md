@@ -43,7 +43,7 @@ var fretboardInstance = $(".my-fretboard-js").data('fretboard');
 Change the tuning via the API:
 
 ``` 
-fretboardInstance.setTuning(tuning);
+fretboardInstance.setTuning(someOtherTuning);
 ```
 
 **numFrets**: 16 by default
@@ -62,7 +62,13 @@ Change chord mode via the API:
 fretboardInstance.setChordMode(false);
 ```
 
-**noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's inputs while the form is being submitted).
+**noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's submit button while the form is being submitted).
+
+Enable / disable note clicking via the API:
+
+```
+fretboardInstance.setNoteClickingDisabled(true);
+```
 
 **allNoteLetters**: An array of strings which represent how the note letters are displayed when the **noteMode** property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
@@ -70,7 +76,15 @@ fretboardInstance.setChordMode(false);
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
+This cannot yet be changed via API.
+
 **noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to 'letter'. The other option is 'interval'. In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
+
+Change the note mode via the API:
+
+```
+fretboardInstance.setNoteMode('interval'); // or "letter"      
+```
 
 **intervalSettings**: When **noteMode** (above) is "interval", this object applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
 
@@ -80,6 +94,7 @@ fretboardInstance.setChordMode(false);
     root: "C"
 }
 ```
+
 Thus given the above object, if your **noteMode** was "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the **intervalSettings** object to:
 
 ```
@@ -88,7 +103,17 @@ Thus given the above object, if your **noteMode** was "interval" and you had cli
     root: "G"
 }
 ```
+
 you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will display according to this "intervals" array and are now relative to the root "G".
+
+Change the interval settings via the API:
+
+```
+fretboardInstance.setIntervalSettings({
+    intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
+    root: "G"
+});
+```
 
 **animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms).
 
