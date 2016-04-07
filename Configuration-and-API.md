@@ -142,7 +142,7 @@ function ($fretboardContainer, $fretboardBody, settings) {
 
 This cannot yet be changed via the API.
 
-**onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard. This will fire when a user clicks a note in the UI, or when you call **setClickedNotes**, **clearClickedNotes**, **setTuning**, or **setNumFrets**. An example array might contain one function to capture the clicked notes, and another function to do something else:
+**onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard. The callbacks will execute when a user clicks a note in the UI. They will also when you call **setTuning** or **setNumFrets** via the API (because you may be removing frets/strings that contained clicked notes, or you may be changing the "stringItsOn" property of the clicked notes). An example array might contain one function to capture the clicked notes, and another function to do something else:
 
 ```
 [function() {
