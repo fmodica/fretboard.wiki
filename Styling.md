@@ -30,8 +30,28 @@ Below is an example **fretboard-container** element. The width is defined in CSS
 }
 ```
 
-You can also change how most of the other fretboard elements look directly with CSS.
+You can also change how most of the other fretboard elements look directly with CSS. Below is the default note style:
+
+```
+.fretboard-container .note {
+    border-radius: 50%;
+    border: 1px solid black;
+    width: 28px;
+    height: 28px;
+    position: absolute;
+    cursor: pointer;
+    z-index: 10;
+    
+    /* These will be animated */
+    opacity: 0;
+    transition: opacity .15s linear;
+    -moz-transition: opacity .15s linear;
+    -webkit-transition: opacity .15s linear;
+    -ms-transition: opacity.15s linear;
+    -o-transition: opacity .15s linear;
+    
+    background: white;
+}
+```
 
 See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme (why would I do this? I don't know. I majored in astronomy. Whatever...)
-
-Note that in the future I may provide other fretboard renderers (e.g. an SVG renderer). You can also write one yourself (details to come).
