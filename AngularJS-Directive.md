@@ -11,4 +11,7 @@ Then pass it into the directive:
 <div fretboard fretboard-config='config'></div>
 ```
 
+## Demo
+http://frank-modica.com/static/fretboarddemo/angular-directive/index.html
+
 More details to come. See the angular-directive folder for an example of its use.
