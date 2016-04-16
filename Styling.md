@@ -13,6 +13,8 @@ By default the **fretboard-body** element grows to meet the height/width of its 
 
 If you want to control the height and/or width of the fretboard dynamically, remove that value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object with returns a height and/or width property (see the Configuration / API section for the details).
 
+Below is an example **fretboard-container** element. The width is defined in CSS, but the height is left out, which means you should calculate it in your **dimensionsFunc**.
+
 ```
 .fretboard-container {
     overflow: hidden;
