@@ -11,7 +11,7 @@ The fretboard itself has a CSS class of **fretboard-body** and you can set thing
 
 By default the **fretboard-body** element grows to meet the height/width of its container, the **fretboard-container** element. So if you want the fretboard height/width to be pixel or percentage value that never changes, just set that in your CSS on the **fretboard-container** class.
 
-If you want to control the height and/or width dynamically, remove that value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object with returns a height and/or width property.
+If you want to control the height and/or width dynamically, remove that value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object with returns a height and/or width property (see the Configuration / API section for the details).
 
 ```
 .fretboard-container {
