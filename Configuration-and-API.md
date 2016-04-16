@@ -115,7 +115,7 @@ fretboardInstance.setIntervalSettings({
 });
 ```
 
-**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 500 (ms). 
+**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
 
 This cannot yet be changed via the API.
 
