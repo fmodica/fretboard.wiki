@@ -1,6 +1,6 @@
 The majority of the fretboard's HTML elements (which represent strings, frets, notes, etc.) are absolutely positioned and animated in JavaScript. This means that you can't really change WHERE elements are. But you have control over how the elements look.
 
-The fretboard itself has a CSS class of "fretboard-body" and you can set things like its background (maybe use a cool image!), border, box-shadow etc.
+The fretboard itself has a CSS class of **fretboard-body** and you can set things like its background (maybe use a cool image!), border, box-shadow etc.
 
 ```
 .fretboard-container .fretboard-body {
@@ -8,6 +8,29 @@ The fretboard itself has a CSS class of "fretboard-body" and you can set things 
     border: 1px solid gray;
 }
 ```
+
+By default the **fretboard-body** element grows to meet the height and width of its container, the **fretboard-container** element. 
+
+If you want to control the height and/or width dynamically, remove the height and/or width from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object.
+
+```
+.fretboard-container {
+    overflow: hidden;
+     /* If width is calculated in the JS leave it out here */
+    width: 100%;
+    /* At a certain point it doesn't make sense for the fretboard
+       size to decrease, so we set a min-width. A scroll-bar will 
+       be displayed.*/
+    min-width: 700px;
+    /* If height is calculated in the JS leave it out here */
+    /* height: 210px; */
+    margin: 0 auto;
+}
+```
+
+
+
+
 
 You can also change how most of the other fretboard elements look directly with CSS.
 
