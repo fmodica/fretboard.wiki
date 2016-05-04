@@ -76,7 +76,7 @@ fretboardInstance.setNoteClickingDisabled(true);
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
-This array cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
+This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
 
 **noteMode**: This determines whether to show the note letters or intervals. It defaults to "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
 
@@ -117,13 +117,13 @@ fretboardInstance.setIntervalSettings({
 
 **animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
 
-This cannot yet be changed via the API.
+This cannot yet be changed via the API. It can only be set on the configuration object. 
 
 **noteCircleList**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
-This cannot yet be changed via the API.
+This cannot yet be changed via the API. It can only be set on the configuration object. 
 
 **dimensionsFunc**: The default function will make the ".fretboard-body" element grow via animation to meet the width and height of its container, which is the ".fretboard-container" element. Technically, this means you can simply set the ".fretboard-container" height/width in CSS, and that will often be sufficient for responsive behavior. But you can supply your own dimensionsFunc function if you want the height/width of the fretboard body to be a complex function of perhaps the number of strings, frets, etc.
 
@@ -140,7 +140,7 @@ function ($fretboardContainer, $fretboardBody, settings) {
 }
 ```
 
-This cannot yet be changed via the API.
+This cannot yet be changed via the API. It can only be set on the configuration object. 
 
 **onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard. The callbacks will execute when a user clicks a note in the UI. They will also be executed when you call **setClickedNotes**, **clearClickedNotes**, **setTuning**, **setNumFrets**, or **changeIntervalSettings**,  via the API. This is because removing frets/strings or changing interval settings may remove or change clicked notes in those areas, or change their "stringItsOn" property. Thus you should be notified of the potential change. 
 
