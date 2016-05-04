@@ -70,15 +70,15 @@ Enable / disable note clicking via the API:
 fretboardInstance.setNoteClickingDisabled(true);
 ```
 
-**allNoteLetters**: An array of strings which represent how the note letters are displayed when the "noteMode" property (discussed below) is "letter". There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
+**allNoteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
 ```
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
-This cannot yet be changed via the API.
+This array cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
 
-**noteMode**: This determines whether to show the notes as note letters or intervals. It defaults to "letter". The other option is "interval". In "interval" mode, the note intervals show instead of the note letters. The **intervalSettings** below then control how they appear.
+**noteMode**: This determines whether to show the note letters or intervals. It defaults to "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
 
 Change the note mode via the API:
 
@@ -86,7 +86,7 @@ Change the note mode via the API:
 fretboardInstance.setNoteMode("interval");      
 ```
 
-**intervalSettings**: When "noteMode" (above) is equal to "interval", the "intervalSettings" property applies. It has an "intervals" property which determines how the intervals are displayed. It also has a "root" property to serve as the root interval. The default is:
+**intervalSettings**: When "noteMode" (above) is set to "interval" then the "intervals" property on this object determines how the intervals are displayed. This object also has a "root" property to serve as the root interval. The default is:
 
 ```
 {
@@ -95,7 +95,7 @@ fretboardInstance.setNoteMode("interval");
 }
 ```
 
-Thus given the above object, if your "noteMode" property was equal to "interval" and you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the "intervalSettings" object to:
+Thus given the above object if you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the "intervalSettings" object to the following:
 
 ```
 {
