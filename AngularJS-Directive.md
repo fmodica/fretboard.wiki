@@ -12,6 +12,6 @@ Then pass it into the directive:
 ```
 
 ## Demo
-http://frank-modica.com/static/fretboarddemo/angular-directive/index.html
+<a href="http://frank-modica.com/static/fretboarddemo/angular-directive/index.html">AngularJS Fretboard Directive Demo</a>
 
 More details to come. See the angular-directive folder for an example of its use.
