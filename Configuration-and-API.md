@@ -220,4 +220,4 @@ fretboardInstance.clearClickedNotes();
 ```
 Learn about styling the fretboard:
 
-https://github.com/fmodica/responsive-fretboard.js/wiki/Styling
+<a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Styling">Learn about styling the fretboard</a>
