@@ -217,4 +217,4 @@ Unclick (hide) all of the clicked notes:
 fretboardInstance.clearClickedNotes();
 ```
 
-<a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Styling">Learn about styling the fretboard</a>
+Learn about <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Styling">styling the fretboard</a>
