@@ -54,4 +54,4 @@ You can also change how most of the other fretboard elements look directly with 
 }
 ```
 
-See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has an astronomy theme (why would I do this? I don't know. I majored in astronomy...)
+See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has a dark theme.
