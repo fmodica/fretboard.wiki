@@ -10,8 +10,3 @@ Then pass it into the directive:
 ```
 <div fretboard fretboard-config='config'></div>
 ```
-
-## Demo
-<a href="http://frank-modica.com/static/fretboarddemo/angular-directive/index.html">AngularJS Fretboard Directive Demo</a>
-
-More details to come. Check out the code example <a href="https://github.com/fmodica/responsive-fretboard.js/blob/master/angular-directive/index.html">here</a>.
