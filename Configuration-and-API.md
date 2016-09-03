@@ -1,6 +1,6 @@
 # Configuration / API
 
-You can pass a configuration object in when initializing the 
+You can pass a configuration object in when initializing the fretboard:
 
 ```
 $(".my-fretboard-js").fretboard({
