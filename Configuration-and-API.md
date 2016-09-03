@@ -11,7 +11,7 @@ $(".my-fretboard-js").fretboard({
 Then you can interact with the fretboard via the API:
 
 ```
-var fretboardInstance = $(".my-fretboard-js").data('fretboard');
+var api = $(".my-fretboard-js").data('fretboard');
 ```
 
 ## Configuration Properties
@@ -43,7 +43,7 @@ var fretboardInstance = $(".my-fretboard-js").data('fretboard');
 Change the tuning via the API:
 
 ``` 
-fretboardInstance.setTuning(someOtherTuning);
+api.setTuning(someOtherTuning);
 ```
 
 **numFrets**: 16 by default
@@ -51,7 +51,7 @@ fretboardInstance.setTuning(someOtherTuning);
 Change the number of frets via the API:
 
 ``` 
-fretboardInstance.setNumFrets(24);
+api.setNumFrets(24);
 ``` 
 
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
@@ -59,7 +59,7 @@ fretboardInstance.setNumFrets(24);
 Change chord mode via the API:
 
 ```
-fretboardInstance.setChordMode(false);
+api.setChordMode(false);
 ```
 
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's submit button while the form is being submitted).
@@ -67,7 +67,7 @@ fretboardInstance.setChordMode(false);
 Enable / disable note clicking via the API:
 
 ```
-fretboardInstance.setNoteClickingDisabled(true);
+api.setNoteClickingDisabled(true);
 ```
 
 **allNoteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
@@ -83,7 +83,7 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 Change the note mode via the API:
 
 ```
-fretboardInstance.setNoteMode("interval");      
+api.setNoteMode("interval");      
 ```
 
 **intervalSettings**: When "noteMode" (above) is set to "interval" then the "intervals" property on this object determines how the intervals are displayed. This object also has a "root" property to serve as the root interval. The default is:
@@ -109,7 +109,7 @@ you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will displa
 Change the interval settings via the API:
 
 ```
-fretboardInstance.setIntervalSettings({
+api.setIntervalSettings({
     intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
     root: "C#/Db"
 });
@@ -148,7 +148,7 @@ An example array of callbacks might contain one function to capture the clicked 
 
 ```
 [function() {
-    var notes = fretboardInstance.getClickedNotes();
+    var notes = api.getClickedNotes();
 }, function() {
     console.log("Do something else");
 }]
@@ -157,7 +157,7 @@ An example array of callbacks might contain one function to capture the clicked 
 Add another callback function to execute when notes are clicked on (or removed from) the fretboard via the API:
 
 ```
-fretboardInstance.addNotesClickedListener(function() {
+api.addNotesClickedListener(function() {
     // Do a third thing
 });
 ```
@@ -202,19 +202,19 @@ var clickedNotes = [{
         fretNumber: 3
     }];
         
-fretboardInstance.setClickedNotes(clickedNotes);
+api.setClickedNotes(clickedNotes);
 ```
 
 Get all notes that are currently clicked (shown) on the fretboard:
 
 ```
-var clickedNotes = fretboardInstance.getClickedNotes();
+var clickedNotes = api.getClickedNotes();
 ```
 
 Unclick (hide) all of the clicked notes:
 
 ``` 
-fretboardInstance.clearClickedNotes();
+api.clearClickedNotes();
 ```
 
 Learn about <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Styling">styling the fretboard</a>
