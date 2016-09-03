@@ -11,7 +11,7 @@ $(".my-fretboard-js").fretboard({
 Then you can interact with the fretboard via the API:
 
 ```
-var api = $(".my-fretboard-js").data('fretboard');
+var api = $(".my-fretboard-js").data('api');
 ```
 
 ## Configuration Properties
