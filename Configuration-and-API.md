@@ -174,34 +174,34 @@ var clickedNotes = [{
             letter: "E",
             octave: 4
         },
-        fretNumber: 3,
+        fret: 3,
         cssClass: "css-class-1"
     },{
         stringItsOn: {
             letter: "B",
             octave: 3
         },
-        fretNumber: 5,
+        fret: 5,
         cssClass: "css-class-2"
     }, {
         stringItsOn: {
             letter: "G",
             octave: 3
         },
-        fretNumber: 4,
+        fret: 4,
         cssClass: "css-class-3"
     }, {
         stringItsOn: {
             letter: "D",
             octave: 3
         },
-        fretNumber: 5
+        fret: 5
     }, {
         stringItsOn: {
             letter: "A",
             octave: 2
         },
-        fretNumber: 3
+        fret: 3
     }];
         
 api.setClickedNotes(clickedNotes);
