@@ -51,6 +51,12 @@ $scope.clickedNotes = [{
     }];
 ```
 
+Any property that has a corresponding "set" function in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a> can be changed this way as well. For example, to change the number of frets:
+
+```
+$scope.numFrets = 24;
+```
+
 Destroy your fretboard by setting the config to null:
 
 ``` 
