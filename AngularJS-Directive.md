@@ -51,11 +51,15 @@ $scope.clickedNotes = [{
     }];
 ```
 
-Any property that has a corresponding "set" function in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a> can be changed this way as well. For example, to change the number of frets:
+If a user clicks a note onto the fretboard it will automatically be placed in the **clickedNotes** array of your config object.
+
+Any property that has a corresponding "set" function in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a> can be changed by placing the new value on your config. For example, to change the number of frets:
 
 ```
 $scope.numFrets = 24;
 ```
+
+Note that the directive is watching references on the config object, so if you want to update an object or an array you should place an entirely new one on the config.
 
 Destroy your fretboard by setting the config to null:
 
