@@ -1,7 +1,7 @@
-# AngularJS Responsive Fretboard Directive
+# AngularJS Fretboard Directive
 This directive provides two-way data-binding between options on the configuration object and the fretboard. 
 
-First you place the configuration object on your scope, using the same available properties described in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a>:
+First you place the configuration object on your scope, using the same available properties described in the <a href="https://github.com/fmodica/fretboard.js/wiki/Configuration-and-API">Config/API documentation</a>:
 
 ```
 $scope.config = {};
@@ -12,7 +12,7 @@ Then pass it into the directive:
 <div fretboard fretboard-config='config'></div>
 ```
 
-Change properties on the config object to have them automatically be updated in the UI. For example, you can programatically click (show) notes on the fretboard by placing them on the config object, in the same format as shown in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a>:
+Change properties on the config object to have them automatically be updated in the UI. For example, you can programatically click (show) notes on the fretboard by placing them on the config object, in the same format as shown in the <a href="https://github.com/fmodica/fretboard.js/wiki/Configuration-and-API">Config/API documentation</a>:
 
 ```
 $scope.clickedNotes = [{
@@ -53,7 +53,7 @@ $scope.clickedNotes = [{
 
 If a user clicks a note onto the fretboard it will automatically be placed in the **clickedNotes** array of your config object.
 
-Any property that has a corresponding "set" function in the <a href="https://github.com/fmodica/responsive-fretboard.js/wiki/Configuration-and-API">Config/API documentation</a> can be changed by placing the new value on your config. For example, to change the number of frets:
+Any property that has a corresponding "set" function in the <a href="https://github.com/fmodica/fretboard.js/wiki/Configuration-and-API">Config/API documentation</a> can be changed by placing the new value on your config. For example, to change the number of frets:
 
 ```
 $scope.numFrets = 24;
