@@ -127,8 +127,6 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 
 **dimensionsFunc**: The default function will make the **.fretboard-body** element grow via animation to meet the width and height of its container, which is the **.fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
-Here is an example dimensionsFunc override. You are passed the **.fretboard-container** and **.fretboard-body** as jQuery objects, along with some settings information. You then return an object with height and/or width properties.
-
 ```
 function ($fretboardContainer, $fretboardBody, settings) {
     var numStrings = settings.tuning.length;
