@@ -9,7 +9,7 @@ The fretboard itself has a CSS class of **fretboard-body** and you can set thing
 }
 ```
 
-By default the **fretboard-body** element grows to meet the height/width of its container (the **fretboard-container** element). So if you want the fretboard height/width to be a pixel or percentage value that never changes, just set that value on your CSS on the **fretboard-container** class:
+By default the **fretboard-body** element is responsive and grows to meet the height/width of its container (the **fretboard-container** element). So if you want the fretboard height/width to be a pixel or percentage value that never changes, just set that value on your CSS on the **fretboard-container** class: 
 
 ```
 .fretboard-container {
@@ -17,6 +17,8 @@ By default the **fretboard-body** element grows to meet the height/width of its 
     height: 210px;
 }
 ```
+
+This is enough to have the default responsive behavior.
 
 If you want to control the height and/or width of the fretboard dynamically, remove the height and/or width value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the <a href="https://github.com/fmodica/fretboard/wiki/Configuration-and-API">Configuration / API section </a> for more details).
 
