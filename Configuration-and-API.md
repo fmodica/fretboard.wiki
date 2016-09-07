@@ -128,7 +128,7 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 **dimensionsFunc**: The default function will make the **.fretboard-body** element grow via animation to meet the width and height of its container, which is the **.fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
 ```
-function ($fretboardContainer, $fretboardBody, settings) {
+var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
     var numStrings = settings.tuning.length;
 
     return {
