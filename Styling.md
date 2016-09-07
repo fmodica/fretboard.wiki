@@ -18,7 +18,7 @@ By default the **fretboard-body** element grows to meet the height/width of its 
 }
 ```
 
-If you want to control the height and/or width of the fretboard dynamically, remove the height and/or width value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the Configuration / API section for the details).
+If you want to control the height and/or width of the fretboard dynamically, remove the height and/or width value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the <a href="https://github.com/fmodica/fretboard/wiki/Configuration-and-API">Configuration / API section </a> for more details).
 
 Below is an example **fretboard-container** element with its width defined in CSS, but the height is left out, which means it should be calculated it in the **dimensionsFunc** property of the configuration object:
 
