@@ -125,9 +125,9 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 
 This cannot yet be changed via the API. It can only be set on the configuration object. 
 
-**dimensionsFunc**: The default function will make the ".fretboard-body" element grow via animation to meet the width and height of its container, which is the ".fretboard-container" element. Technically, this means you can simply set the ".fretboard-container" height/width in CSS, and that will often be sufficient for responsive behavior. But you can supply your own dimensionsFunc function if you want the height/width of the fretboard body to be a complex function of perhaps the number of strings, frets, etc.
+**dimensionsFunc**: The default function will make the **.fretboard-body** element grow via animation to meet the width and height of its container, which is the **.fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
-Here is an example dimensionsFunc override. You are passed the ".fretboard-container" and ".fretboard-body" as jQuery objects. You then return an object with height and/or width properties:
+Here is an example dimensionsFunc override. You are passed the **.fretboard-container** and **.fretboard-body** as jQuery objects, along with some settings information. You then return an object with height and/or width properties.
 
 ```
 function ($fretboardContainer, $fretboardBody, settings) {
@@ -140,7 +140,10 @@ function ($fretboardContainer, $fretboardBody, settings) {
 }
 ```
 
-This cannot yet be changed via the API. It can only be set on the configuration object. 
+This function cannot yet be changed via the API. It can only be set on the configuration object. 
+
+See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
+
 
 **onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard. The callbacks will execute when a user clicks a note in the UI. They will also be executed when you call **setClickedNotes**, **clearClickedNotes**, **setTuning**, **setNumFrets**, or **setIntervalSettings**,  via the API. This is because removing frets/strings or changing interval settings may remove or change clicked notes in those areas, or change their "stringItsOn" property. Thus you should be notified of the potential change. 
 
