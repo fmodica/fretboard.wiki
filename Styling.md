@@ -1,6 +1,6 @@
 The majority of the fretboard's HTML elements (which represent strings, frets, notes, etc.) are absolutely positioned and animated in JavaScript. This means that you can't really change WHERE elements are. But you have control over how the elements look.
 
-The fretboard itself has a CSS class of **fretboard-body** and you can set things like its background (maybe use a cool image!), border, box-shadow etc.
+The fretboard itself has a CSS class of **fretboard-body** and you can set things like its background (maybe use a cool image!), border, box-shadow etc:
 
 ```
 .fretboard-container .fretboard-body {
@@ -9,25 +9,41 @@ The fretboard itself has a CSS class of **fretboard-body** and you can set thing
 }
 ```
 
-By default the **fretboard-body** element grows to meet the height/width of its container, the **fretboard-container** element. So if you want the fretboard height/width to be a pixel or percentage value that never changes, just set that in your CSS on the **fretboard-container** class.
-
-If you want to control the height and/or width of the fretboard dynamically, remove that value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the Configuration / API section for the details).
-
-Below is an example **fretboard-container** element. The width is defined in CSS, but the height is left out, which means you should calculate it in your **dimensionsFunc**.
+By default the **fretboard-body** element grows to meet the height/width of its container (the **fretboard-container** element). So if you want the fretboard height/width to be a pixel or percentage value that never changes, just set that value on your CSS on the **fretboard-container** class:
 
 ```
 .fretboard-container {
-    overflow: hidden;
-     /* If width is calculated in the JS leave it out here */
     width: 100%;
-    /* At a certain point it doesn't make sense for the fretboard
-       size to decrease, so we set a min-width. A scroll-bar will 
-       be displayed.*/
-    min-width: 700px;
-    /* If height is calculated in the JS leave it out here */
-    /* height: 210px; */
-    margin: 0 auto;
+    height: 210px;
 }
+```
+
+If you want to control the height and/or width of the fretboard dynamically, remove the height and/or width value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the Configuration / API section for the details).
+
+Below is an example **fretboard-container** element with its width defined in CSS, but the height is left out, which means it should be calculated it in the **dimensionsFunc** property of the configuration object:
+
+CSS: 
+
+```
+.fretboard-container {
+    width: 100%;
+}
+```
+
+JS:
+ 
+```
+var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
+    var numStrings = settings.tuning.length;
+
+    return {
+       height: numStrings * 32
+    };
+};
+
+$(".my-fretboard-js").fretboard({
+    dimensionsFunc: dimensionsFunc
+});
 ```
 
 You can also change how most of the other fretboard elements look directly with CSS. Below is the default style for a clicked note:
@@ -40,4 +56,38 @@ You can also change how most of the other fretboard elements look directly with 
 }
 ```
 
-See the index.html for an example of 2 fretboards. One is using the default CSS, and another (commented out) has a dark theme.
+## Themes
+To create a new theme you can simply add a CSS class to your fretboard:
+
+```
+div class="my-fretboard-js dark-theme"></div>
+```
+
+Then target that CSS class in your styles:
+
+```
+.fretboard-container.dark-theme .fretboard-body {
+    background-color: black;
+}
+
+.fretboard-container.dark-theme .string {
+    background: white;
+}
+
+.fretboard-container.dark-theme .note.clicked {
+    background: green;
+    border: 1px solid white;
+}
+
+.fretboard-container.dark-theme .note {
+    border: 1px solid green;
+}
+
+.fretboard-container.dark-theme .fret-line {
+    background: white;
+}
+
+.fretboard-container.dark-theme .note-circle {
+    background: white;
+}
+```
