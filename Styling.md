@@ -30,27 +30,13 @@ Below is an example **fretboard-container** element. The width is defined in CSS
 }
 ```
 
-You can also change how most of the other fretboard elements look directly with CSS. Below is the default note style:
+You can also change how most of the other fretboard elements look directly with CSS. Below is the default style for a clicked note:
 
 ```
-.fretboard-container .note {
-    border-radius: 50%;
-    border: 1px solid black;
-    width: 28px;
-    height: 28px;
-    position: absolute;
-    cursor: pointer;
-    z-index: 10;
-    
-    /* These will be animated */
-    opacity: 0;
-    transition: opacity .15s linear;
-    -moz-transition: opacity .15s linear;
-    -webkit-transition: opacity .15s linear;
-    -ms-transition: opacity.15s linear;
-    -o-transition: opacity .15s linear;
-    
-    background: white;
+.fretboard-container .note.clicked {
+    background: blue;
+    border: 1px solid white;
+    opacity: 1;
 }
 ```
 
