@@ -22,7 +22,7 @@ This is enough to have the default responsive behavior.
 
 If you want custom responsive behavior by controlling the height and/or width of the fretboard dynamically, remove the height and/or width value from your **fretboard-container** CSS class. Then create a **dimensionsFunc** property in your configuration object which returns a height and/or width property (see the <a href="https://github.com/fmodica/fretboard/wiki/Configuration-and-API">Configuration / API section </a> for configuration details).
 
-Below is an example **fretboard-container** element with its width defined in CSS, but the height is reset, which means it should be calculated it in the **dimensionsFunc** property of the configuration object:
+Below is an example **fretboard-container** element with its width defined in CSS, but the height is reset so that it does not have the default value, which means it should be calculated it in the **dimensionsFunc** property of the configuration object:
 
 CSS: 
 
