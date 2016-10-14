@@ -138,7 +138,7 @@ var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
 }
 ```
 
-This function cannot yet be changed via the API. It can only be set on the configuration object. 
+Your calculated height and/or width will be placed on the **.fretboard-body** element. This function cannot yet be changed via the API. It can only be set on the configuration object. 
 
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
 
