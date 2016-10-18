@@ -125,7 +125,7 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 
 This cannot yet be changed via the API. It can only be set on the configuration object. 
 
-**dimensionsFunc**: The default function will make the **.fretboard-body** element grow via animation to meet the width and height of its container, which is the **.fretboard-container** element. If you want custom responsive behavior, define this function yourself:
+**dimensionsFunc**: The default function will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
 ```
 var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
@@ -138,7 +138,7 @@ var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
 }
 ```
 
-Your calculated height and/or width will be placed on the **.fretboard-body** element. This function cannot yet be changed via the API. It can only be set on the configuration object. 
+Your calculated height and/or width will be placed on the **fretboard-body** element. This function cannot yet be changed via the API. It can only be set on the configuration object. 
 
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
 
