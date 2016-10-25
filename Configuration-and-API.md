@@ -214,9 +214,6 @@ This will add to the notes that are currently clicked on the fretboard. So if yo
 api.setClickedNotes(clickedNotes, true);
 ```
 
-
-api.setClickedNotes(clickedNotes, true);
-
 Unclick (hide) all of the clicked notes:
 
 ``` 
