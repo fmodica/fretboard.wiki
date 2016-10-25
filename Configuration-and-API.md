@@ -208,6 +208,15 @@ var clickedNotes = [{
 api.setClickedNotes(clickedNotes);
 ```
 
+This will add to the notes that are currently clicked on the fretboard. So if you are in chord mode, or note clicking is disabled, this API call will ignore those settings and click notes even though the user cannot. If you want this API call to obey the current settings (behave like the user) pass an additional boolean:
+
+```
+api.setClickedNotes(clickedNotes, true);
+```
+
+
+api.setClickedNotes(clickedNotes, true);
+
 Unclick (hide) all of the clicked notes:
 
 ``` 
