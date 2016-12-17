@@ -16,39 +16,46 @@ Change properties on the config object to have them automatically be updated in 
 
 ```
 $scope.config.clickedNotes = [{
-        stringItsOn: {
-            letter: "E",
-            octave: 4
-        },
+    string: {
+        letter: "E",
+        octave: 4
+    }, notes: [{
         fret: 3,
-        cssClass: "css-class-1"
-    },{
-        stringItsOn: {
-            letter: "B",
-            octave: 3
-        },
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "B",
+        octave: 3
+    }, notes: [{
         fret: 5,
-        cssClass: "css-class-2"
-    }, {
-        stringItsOn: {
-            letter: "G",
-            octave: 3
-        },
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "G",
+        octave: 3
+    }, notes: [{
         fret: 4,
-        cssClass: "css-class-3"
-    }, {
-        stringItsOn: {
-            letter: "D",
-            octave: 3
-        },
-        fret: 5
-    }, {
-        stringItsOn: {
-            letter: "A",
-            octave: 2
-        },
-        fret: 3
-    }];
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "D",
+        octave: 3
+    }, notes: [{
+        fret: 5,
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "A",
+        octave: 2
+    }, notes: [{
+        fret: 3,
+        cssClass: "red"
+    }]
+}];
 ```
 
 If a user clicks a note onto the fretboard it will automatically be placed in the **clickedNotes** array of your config object.
