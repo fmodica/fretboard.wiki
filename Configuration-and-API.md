@@ -167,51 +167,58 @@ Callbacks cannot yet be removed once they are added.
 
 ## Additional API Methods
 
-You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes, so you can distinguish between notes programatically set by you, and notes clicked by the user:
+You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes. This can be useful if you want to distinguish between notes programatically set by you, and notes clicked by the user:
 
 ```
-var clickedNotes = [{
-        stringItsOn: {
-            letter: "E",
-            octave: 4
-        },
+var cMaj7Notes = [{
+    string: {
+        letter: "E",
+        octave: 4
+    }, notes: [{
         fret: 3,
-        cssClass: "css-class-1"
-    },{
-        stringItsOn: {
-            letter: "B",
-            octave: 3
-        },
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "B",
+        octave: 3
+    }, notes: [{
         fret: 5,
-        cssClass: "css-class-2"
-    }, {
-        stringItsOn: {
-            letter: "G",
-            octave: 3
-        },
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "G",
+        octave: 3
+    }, notes: [{
         fret: 4,
-        cssClass: "css-class-3"
-    }, {
-        stringItsOn: {
-            letter: "D",
-            octave: 3
-        },
-        fret: 5
-    }, {
-        stringItsOn: {
-            letter: "A",
-            octave: 2
-        },
-        fret: 3
-    }];
-        
-api.setClickedNotes(clickedNotes);
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "D",
+        octave: 3
+    }, notes: [{
+        fret: 5,
+        cssClass: "red"
+    }]
+}, {
+    string: {
+        letter: "A",
+        octave: 2
+    }, notes: [{
+        fret: 3,
+        cssClass: "red"
+    }]
+}];
+
+api.setClickedNotes(cMaj7Notes);
 ```
 
 This will add to the notes that are currently clicked on the fretboard. So if you are in chord mode, or note clicking is disabled, this API call will ignore those settings and click notes even though the user cannot. If you want this API call to obey the current settings (behave like the user) pass an additional boolean:
 
 ```
-api.setClickedNotes(clickedNotes, true);
+api.setClickedNotes(cMaj7Notes, true);
 ```
 
 Unclick (hide) all of the clicked notes:
