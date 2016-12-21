@@ -119,7 +119,7 @@ api.setIntervalSettings({
 
 This cannot yet be changed via the API. It can only be set on the configuration object. 
 
-**noteCircleList**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
+**noteCircles**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
