@@ -155,15 +155,19 @@ An example array of callbacks might contain one function to capture the clicked 
 }]
 ```
 
-Add another callback function to execute when notes are clicked on (or removed from) the fretboard via the API:
+Add a callback via the API:
 
 ```
-api.addNotesClickedListener(function() {
+api.addNotesClickedCallback(function() {
     // Do a third thing
 });
 ```
 
-Callbacks cannot yet be removed once they are added.
+Remove a callback via the API:
+
+```
+api.removeNotesClickedCallback(functionName);
+```
 
 ## Additional API Methods
 
