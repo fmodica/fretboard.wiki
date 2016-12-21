@@ -143,7 +143,7 @@ Your calculated height and/or width will be placed on the **fretboard-body** ele
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
 
 
-**onClickedNotesChange**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard by the user. 
+**clickedNoteCallbacks**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard by the user. 
 
 An example array of callbacks might contain one function to capture the clicked notes, and another function to do something else:
 
