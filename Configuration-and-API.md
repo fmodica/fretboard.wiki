@@ -140,7 +140,7 @@ var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
 
 Your calculated height and/or width will be placed on the **fretboard-body** element. 
 
-Change **dimensionsFunc** via the API:
+Change the dimensions function via the API:
 
 ```
 var newFunc = function($fretboardContainer, $fretboardBody, settings) {
