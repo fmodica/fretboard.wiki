@@ -254,6 +254,10 @@ var clickedNotes = api.getClickedNotes();
 
 Note that **getClickedNotes** may return note objects that have more information than you currently have about each clicked note. So you may want to call **getClickedNotes** after you call **setClickedNotes** or **setIntervalSettings**. You may also want to call **getClickedNotes** after calling **setTuning** or **setNumFrets**, because altering the fretboard may remove clicked notes.
 
+**getAllNotes**: Get all of the notes on the fretboard (clicked or unclicked):
 
+```
+api.getAllNotes();
+```
 
 Learn about <a href="https://github.com/fmodica/fretboard.js/wiki/Styling">styling the fretboard</a>
