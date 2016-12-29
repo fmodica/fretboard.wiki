@@ -186,7 +186,7 @@ api.removeNotesClickedCallback(functionName);
 
 ## Additional API Methods
 
-You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes. This can be useful if you want to distinguish between notes programatically set by you, and notes clicked by the user:
+**setClickedNotes**: You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a "cssClass" property it will be added to the notes. This can be useful if you want to distinguish between notes programatically set by you, and notes clicked by the user:
 
 ```
 var cMaj7Notes = [{
@@ -240,18 +240,20 @@ This will add to the notes that are currently clicked on the fretboard. So if yo
 api.setClickedNotes(cMaj7Notes, true);
 ```
 
-Unclick (hide) all of the clicked notes:
+**clearClickedNotes**: Clear (hide) all of the clicked notes:
 
 ``` 
 api.clearClickedNotes();
 ```
 
-Get all notes that are currently clicked (shown) on the fretboard:
+**getClickedNotes** Get all notes that are currently clicked (shown) on the fretboard:
 
 ```
 var clickedNotes = api.getClickedNotes();
 ```
 
 Note that **getClickedNotes** may return note objects that have more information than you currently have about each clicked note. So you may want to call **getClickedNotes** after you call **setClickedNotes** or **setIntervalSettings**. You may also want to call **getClickedNotes** after calling **setTuning** or **setNumFrets**, because altering the fretboard may remove clicked notes.
+
+
 
 Learn about <a href="https://github.com/fmodica/fretboard.js/wiki/Styling">styling the fretboard</a>
