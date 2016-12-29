@@ -86,7 +86,7 @@ Change the note mode via the API:
 api.setNoteMode("interval");      
 ```
 
-**intervalSettings**: When "noteMode" (above) is set to "interval" then the "intervals" property on this object determines how the intervals are displayed. This object also has a "root" property to serve as the root interval. The default is:
+**intervalSettings**: When "noteMode" (above) is set to "interval" then this property determines how the intervals are displayed. The default is:
 
 ```
 {
@@ -95,16 +95,7 @@ api.setNoteMode("interval");
 }
 ```
 
-Thus given the above object if you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b9". If you clicked the same notes (C, Eb, and G, Bb, C#) but changed the "intervalSettings" object to the following:
-
-```
-{
-    intervals: ['R', 'b2/b9', '9', 'b3/#9', '3', '4/11', 'b5/#11', '5', 'b6/#5', '6/13/bb7', 'b7', '7'],
-    root: "G"
-}
-```
-
-you would instead see "4, b6, 1, b3/#9, b5/#11", since the intervals will display according to this "intervals" array and are now relative to the root "G".
+Thus given the object above, if you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b2" since the intervals are relative to the root "C".
 
 Change the interval settings via the API:
 
@@ -117,13 +108,21 @@ api.setIntervalSettings({
 
 **animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
 
-This cannot yet be changed via the API. It can only be set on the configuration object. 
+Change the animation speed via the API:
+
+```
+api.setAnimationSpeed(1000);
+```
 
 **noteCircles**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
-This cannot yet be changed via the API. It can only be set on the configuration object. 
+Change the note circles via the API:
+
+```
+api.setNoteCircles([0, 12, 24]);
+```
 
 **dimensionsFunc**: The default function will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
