@@ -152,7 +152,7 @@ var newFunc = function($fretboardContainer, $fretboardBody, settings) {
     };
 };
 
-api.SetDimensionsFunc(newFunc);
+api.setDimensionsFunc(newFunc);
 ```
 
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
