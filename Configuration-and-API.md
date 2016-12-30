@@ -46,6 +46,8 @@ Change the tuning via the API:
 api.setTuning(someOtherTuning);
 ```
 
+***
+
 **numFrets**: 16 by default
 
 Change the number of frets via the API:
@@ -53,6 +55,8 @@ Change the number of frets via the API:
 ``` 
 api.setNumFrets(24);
 ``` 
+
+***
 
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
 
@@ -62,6 +66,8 @@ Change chord mode via the API:
 api.setChordMode(false);
 ```
 
+***
+
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's submit button while the form is being submitted).
 
 Enable / disable note clicking via the API:
@@ -69,6 +75,8 @@ Enable / disable note clicking via the API:
 ```
 api.setNoteClickingDisabled(true);
 ```
+
+***
 
 **allNoteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
 
@@ -78,6 +86,8 @@ api.setNoteClickingDisabled(true);
 
 This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
 
+***
+
 **noteMode**: This determines whether to show the note letters or intervals. It defaults to "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
 
 Change the note mode via the API:
@@ -85,6 +95,8 @@ Change the note mode via the API:
 ```
 api.setNoteMode("interval");      
 ```
+
+***
 
 **intervalSettings**: When "noteMode" (above) is set to "interval" then this property determines how the intervals are displayed. The default is:
 
@@ -106,6 +118,8 @@ api.setIntervalSettings({
 });
 ```
 
+***
+
 **animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
 
 Change the animation speed via the API:
@@ -113,6 +127,8 @@ Change the animation speed via the API:
 ```
 api.setAnimationSpeed(1000);
 ```
+
+***
 
 **noteCircles**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
 
@@ -123,6 +139,8 @@ Change the note circles via the API:
 ```
 api.setNoteCircles([0, 12, 24]);
 ```
+
+***
 
 **dimensionsFunc**: The default function will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
@@ -157,6 +175,7 @@ api.setDimensionsFunc(newFunc);
 
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
 
+***
 
 **clickedNoteCallbacks**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard by the user. 
 
@@ -183,6 +202,8 @@ Remove a callback via the API:
 ```
 api.removeNotesClickedCallback(functionName);
 ```
+
+***
 
 ## Additional API Methods
 
@@ -254,10 +275,14 @@ var clickedNotes = api.getClickedNotes();
 
 Note that **getClickedNotes** may return note objects that have more information than you currently have about each clicked note. So you may want to call **getClickedNotes** after you call **setClickedNotes** or **setIntervalSettings**. You may also want to call **getClickedNotes** after calling **setTuning** or **setNumFrets**, because altering the fretboard may remove clicked notes.
 
+***
+
 **getAllNotes**: Get all of the notes on the fretboard (clicked or unclicked):
 
 ```
 api.getAllNotes();
 ```
+
+***
 
 Learn about <a href="https://github.com/fmodica/fretboard.js/wiki/Styling">styling the fretboard</a>
