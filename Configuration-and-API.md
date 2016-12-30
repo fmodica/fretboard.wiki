@@ -16,7 +16,7 @@ var api = $(".my-fretboard-js").data('api');
 
 ## Configuration Properties
 
-**tuning**: An array of note objects that represents the tuning, from high to low. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
+**tuning**: An array of note objects that represents the tuning. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
 
 ```
 [{
@@ -40,7 +40,7 @@ var api = $(".my-fretboard-js").data('api');
 }]
 ```
 
-Change the tuning via the API:
+After initialization, you can change the tuning via the API:
 
 ``` 
 api.setTuning(someOtherTuning);
@@ -50,7 +50,7 @@ api.setTuning(someOtherTuning);
 
 **numFrets**: 16 by default
 
-Change the number of frets via the API:
+After initialization, you can change the number of frets via the API:
 
 ``` 
 api.setNumFrets(24);
@@ -60,7 +60,7 @@ api.setNumFrets(24);
 
 **isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
 
-Change chord mode via the API:
+After initialization, you can change chord mode via the API:
 
 ```
 api.setChordMode(false);
@@ -70,7 +70,7 @@ api.setChordMode(false);
 
 **noteClickingDisabled**: If this is true a user cannot click a note. This might be useful if you are taking information about the fretboard and sending it to the server and you don't want someone to be able to click during that time (kind of like disabling a form's submit button while the form is being submitted).
 
-Enable / disable note clicking via the API:
+After initialization, you can enable / disable note clicking via the API:
 
 ```
 api.setNoteClickingDisabled(true);
@@ -90,7 +90,7 @@ This cannot yet be changed via the API. It can only be set on the configuration 
 
 **noteMode**: This determines whether to show the note letters or intervals. It defaults to "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
 
-Change the note mode via the API:
+After initialization, you can change the note mode via the API:
 
 ```
 api.setNoteMode("interval");      
@@ -109,7 +109,7 @@ api.setNoteMode("interval");
 
 Thus given the object above, if you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b2" since the intervals are relative to the root "C".
 
-Change the interval settings via the API:
+After initialization, you can change the interval settings via the API:
 
 ```
 api.setIntervalSettings({
@@ -122,7 +122,7 @@ api.setIntervalSettings({
 
 **animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
 
-Change the animation speed via the API:
+After initialization, you can change the animation speed via the API:
 
 ```
 api.setAnimationSpeed(1000);
@@ -134,7 +134,7 @@ api.setAnimationSpeed(1000);
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
-Change the note circles via the API:
+After initialization, you can change the note circles via the API:
 
 ```
 api.setNoteCircles([0, 12, 24]);
@@ -157,7 +157,7 @@ var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
 
 Your calculated height and/or width will be placed on the **fretboard-body** element. 
 
-Change the dimensions function via the API:
+After initialization, you can change the dimensions function via the API:
 
 ```
 var newFunc = function($fretboardContainer, $fretboardBody, settings) {
