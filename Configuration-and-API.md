@@ -177,7 +177,7 @@ See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling sect
 
 ***
 
-**clickedNoteCallbacks**: An array of functions (callbacks) to be executed when notes are clicked on (or removed) from the fretboard by the user. 
+**clickedNoteCallbacks**: An array of functions (callbacks) to be executed when notes are clicked on / off the fretboard by the user. 
 
 An example array of callbacks might contain one function to capture the clicked notes, and another function to do something else:
 
