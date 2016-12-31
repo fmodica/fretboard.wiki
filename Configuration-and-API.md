@@ -48,7 +48,7 @@ api.setTuning(someOtherTuning);
 
 ***
 
-**numFrets**: 16 by default
+**numFrets**: 15 by default
 
 After initialization, you can change the number of frets via the API:
 
