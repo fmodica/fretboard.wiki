@@ -283,6 +283,12 @@ Note that **getClickedNotes** may return note objects that have more information
 api.getAllNotes();
 ```
 
+**destroy**: Destroy the fretboard:
+
+```
+api.destroy();
+```
+
 ***
 
 Learn about <a href="https://github.com/fmodica/fretboard.js/wiki/Styling">styling the fretboard</a>
