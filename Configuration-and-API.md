@@ -16,6 +16,16 @@ var api = $(".my-fretboard-js").data('api');
 
 ## Configuration Properties
 
+**allNoteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
+
+```
+["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
+```
+
+This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
+
+***
+
 **tuning**: An array of note objects that represents the tuning. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
 
 ```
@@ -75,16 +85,6 @@ After initialization, you can enable / disable note clicking via the API:
 ```
 api.setNoteClickingDisabled(true);
 ```
-
-***
-
-**allNoteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
-
-```
-["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
-```
-
-This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
 
 ***
 
