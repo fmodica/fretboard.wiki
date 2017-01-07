@@ -207,7 +207,9 @@ api.removeNotesClickedCallback(functionName);
 
 ## Additional API Methods
 
-**setClickedNotes**: You can programatically click (show) notes on the fretboard. Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a **cssClass** property, that class will be added to the note in the DOM. This can be useful if you want to distinguish between notes clicked programatically, and notes clicked by the user. The CSS class will be removed once the user interacts with the note.
+**setClickedNotes**: You can programatically click (show) notes on the fretboard. 
+
+Here is an example of programatically clicking the notes of a Cmaj7 chord onto the fretboard. If you provide a **cssClass** property, that class will be added to the note in the DOM. This can be useful if you want to distinguish between notes clicked programatically, and notes clicked by the user. The CSS class will be removed once the user unclicks the note.
 
 ```
 var cMaj7Notes = [{
