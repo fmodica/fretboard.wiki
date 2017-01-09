@@ -22,7 +22,7 @@ var api = $(".my-fretboard-js").data('api');
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
-This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when the "noteMode" property is set to "letter" (more information below). This is the default.
+This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when **noteMode** is set to "letter" (more information below). This is the default.
 
 ***
 
