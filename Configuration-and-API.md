@@ -16,17 +16,15 @@ var api = $(".my-fretboard-js").data('api');
 
 ## Configuration Properties
 
-**noteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default array is:
+**noteLetters**: An array of strings which represent how the note letters are displayed. There must be 12 items in this array. The lowest item should represent the note at which the octave number is incremented. The default is:
 
 ```
 ["C", "C#/Db", "D", "D#/Eb", "E", "F", "F#/Gb", "G", "Ab/G#", "A", "A#/Bb", "B"]
 ```
 
-This cannot yet be changed via the API. It can only be set on the configuration object. Note that you will see note letters instead of note intervals when **noteMode** is set to "letter" (more information below). This is the default.
-
 ***
 
-**tuning**: An array of note objects that represents the tuning. Each note object has a "letter" and "octave" property. The default array represents Standard E Tuning:
+**tuning**: An array of note objects that represents the tuning. Each note object has a "letter" and "octave" property. The default represents Standard E Tuning:
 
 ```
 [{
@@ -58,7 +56,7 @@ api.setTuning(someOtherTuning);
 
 ***
 
-**numFrets**: 15 by default
+**numFrets**: The number of frets. The default is 15.
 
 After initialization, you can change the number of frets via the API:
 
@@ -68,7 +66,7 @@ api.setNumFrets(24);
 
 ***
 
-**isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. It defaults to true. Set it to false when you want to allow the user to click scales onto the fretboard. 
+**isChordMode**: A boolean which when true means that only one note can be clicked on a string at a time. The default is true. Set it to false when you want to allow the user to click scales onto the fretboard. 
 
 After initialization, you can change chord mode via the API:
 
@@ -88,7 +86,7 @@ api.setNoteClickingDisabled(true);
 
 ***
 
-**noteMode**: This determines whether to show the note letters or intervals. It defaults to "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
+**noteMode**: This determines whether to show the note letters or intervals. The default is "letter". Set it to "interval" to show note intervals instead of letters. The **intervalSettings** below controls how they appear.
 
 After initialization, you can change the note mode via the API:
 
@@ -98,51 +96,37 @@ api.setNoteMode("interval");
 
 ***
 
-**intervalSettings**: When "noteMode" (above) is set to "interval" then this property determines how the intervals are displayed. The default is:
+**intervals**: When **noteMode** (above) is set to "interval" then this property determines how the intervals are displayed. The default is:
 
 ```
-{
-    intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
-    root: "C"
-}
-```
-
-Thus given the object above, if you had clicked the notes C, Eb, and G, Bb, C# onto the fretboard, they would show as "1, b3, 5, b7, b2" since the intervals are relative to the root "C".
-
-After initialization, you can change the interval settings via the API:
-
-```
-api.setIntervalSettings({
-    intervals: ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7'],
-    root: "C#/Db"
-});
+['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7']
 ```
 
 ***
 
-**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms). 
+**root**: The root for the **intervals** array. The default is "C".
 
-After initialization, you can change the animation speed via the API:
+For example, when **noteMode** (above) is set to "interval", and you click the notes "C", "E", "G", and B onto the fretboard, they would show as "1", "3", "5", and "7" because the intervals are relative to the root "C". If the root were "G", you'd see "4", "6", "1", and "3".
+
+After initialization, you can change the root via the API:
 
 ```
-api.setAnimationSpeed(1000);
+api.setRoot("C#/Db");
 ```
 
 ***
 
-**noteCircles**: An array of fret numbers where a circle is displayed to mark the fret. The default array is:
+**animationSpeed**: This determines how fast the fretboard body and all inner elements are animated. The default is 400 (ms).
+
+***
+
+**noteCircles**: An array of fret numbers where a circle is displayed to mark the fret. The default is:
 
 ```[3, 5, 7, 9, 12, 15, 17, 19, 21, 24]```
 
-After initialization, you can change the note circles via the API:
-
-```
-api.setNoteCircles([0, 12, 24]);
-```
-
 ***
 
-**dimensionsFunc**: The default function will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
+**dimensionsFunc**: A function which will return the width and/or height of the fretboard. The function is executed when the fretboard initialized and during the window "resize" event. The default will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
 ```
 var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
@@ -156,22 +140,6 @@ var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
 ```
 
 Your calculated height and/or width will be placed on the **fretboard-body** element. 
-
-After initialization, you can change the dimensions function via the API:
-
-```
-var newFunc = function($fretboardContainer, $fretboardBody, settings) {
-    var numStrings = settings.tuning.length;
-    var numFrets = settings.numFrets;
-
-    return {
-        height: numStrings * 26,
-        width: numFrets * 25
-    };
-};
-
-api.setDimensionsFunc(newFunc);
-```
 
 See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling section</a> for more details.
 
@@ -187,20 +155,6 @@ An example array of callbacks might contain one function to capture the clicked 
 }, function() {
     console.log("Do something else");
 }]
-```
-
-Add a callback via the API:
-
-```
-api.addNotesClickedCallback(function() {
-    // Do a third thing
-});
-```
-
-Remove a callback via the API:
-
-```
-api.removeNotesClickedCallback(functionName);
 ```
 
 ***
