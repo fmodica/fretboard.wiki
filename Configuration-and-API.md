@@ -145,16 +145,12 @@ See the <a href="https://github.com/fmodica/fretboard/wiki/Styling">Styling sect
 
 ***
 
-**notesClickedCallbacks**: An array of functions (callbacks) to be executed when notes are clicked on / off the fretboard by the user. 
-
-An example array of callbacks might contain one function to capture the clicked notes, and another function to do something else:
+**notesClickedCallback**: A function to be executed when notes are clicked on / off the fretboard by the user. For example, you may want to call **getClickedNotes** (described below) inside of this function:
 
 ```
-[function() {
+function() {
     var notes = api.getClickedNotes();
-}, function() {
-    console.log("Do something else");
-}]
+}
 ```
 
 ***
