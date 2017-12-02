@@ -229,7 +229,7 @@ api.clearClickedNotes();
 var clickedNotes = api.getClickedNotes();
 ```
 
-Note that **getClickedNotes** may return note objects that have more information than you currently have about each clicked note, such as the letter/octave and the interval of the clicked note. So you may want to call **getClickedNotes** after you call **setClickedNotes** or **setIntervalSettings**. You may also want to call **getClickedNotes** after calling **setTuning** or **setNumFrets**, because altering the fretboard may remove clicked notes.
+Note that **getClickedNotes** may return note objects that have more information than you currently have about each clicked note, such as the letter/octave and the interval of the clicked note. So you may want to call **getClickedNotes** after you call **setClickedNotes** or **setRoot**. You may also want to call **getClickedNotes** after calling **setTuning** or **setNumFrets**, because altering the fretboard may remove clicked notes.
 
 ***
 
