@@ -96,7 +96,7 @@ api.setNoteMode("interval");
 
 ***
 
-**intervals**: When **noteMode** (above) is set to "interval" then this property determines how the intervals are displayed. The default is:
+**intervals**: When **noteMode** (described above) is set to "interval" then this property determines how the intervals are displayed. The default is:
 
 ```
 ['1', 'b2', '2', 'b3', '3', '4', 'b5', '5', 'b6', '6', 'b7', '7']
@@ -106,7 +106,7 @@ api.setNoteMode("interval");
 
 **root**: The root for the **intervals** array. The default is "C".
 
-For example, when **noteMode** (above) is set to "interval", and you click the notes "C", "E", "G", and B onto the fretboard, they would show as "1", "3", "5", and "7" because the intervals are relative to the root "C". If the root were "G", you'd see "4", "6", "1", and "3".
+For example, when **noteMode** (described above) is set to "interval", and you click the notes "C", "E", "G", and B onto the fretboard, they would show as "1", "3", "5", and "7" because the intervals are relative to the root "C". If the root were "G", you'd see "4", "6", "1", and "3".
 
 After initialization, you can change the root via the API:
 
