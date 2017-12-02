@@ -126,7 +126,7 @@ api.setRoot("C#/Db");
 
 ***
 
-**dimensionsFunc**: A function which sets the width and/or height of the fretboard. The function is executed when the fretboard initialized and during the window "resize" event. The default will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
+**dimensionsFunc**: A function which sets the width and/or height of the fretboard. It is executed when the fretboard initializes and during the window "resize" event. The default will make the **fretboard-body** element grow via animation to meet the width and height of its container, which is the **fretboard-container** element. If you want custom responsive behavior, define this function yourself:
 
 ```
 var dimensionsFunc = function ($fretboardContainer, $fretboardBody, settings) {
